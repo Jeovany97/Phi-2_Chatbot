@@ -1,0 +1,6 @@
+transformers
+huggingface_hub
+accelerate
+streamlit
+torch
+numpy
